@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-AUGC000604MMNGRLA2
+AUGC000604MMNGRLA2
